@@ -1,0 +1,21 @@
+# Maven / Gradle build output
+/target/
+/build/
+
+# IDE files
+/.idea/
+/.vscode/
+/*.iml
+
+# Logs and temp files
+*.log
+*.tmp
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Application config
+application.properties
+application.yml
